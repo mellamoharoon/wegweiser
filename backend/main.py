@@ -134,7 +134,7 @@ def generate_response(
         if isinstance(block, dict) and block.get("type") == "text":
             text_parts.append(block.get("text", ""))
 
-        return "\n".join(text_parts).strip()
+    return "\n".join(text_parts).strip()
 
 
 
